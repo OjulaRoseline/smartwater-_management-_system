@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Water Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>Smart Water Management</h1>
+    </header>
+
+    <div class="dashboard-container">
+        <div class="card">
+            <h3>Tank Level</h3>
+            <div class="tank-visual">
+                <div id="water-fill" style="height: 50%;"></div>
+            </div>
+            <h2 id="level-text">50%</h2>
+        </div>
+
+        <div class="card">
+            <h3>Pump Status</h3>
+            <p>The pump is currently: <span id="pump-status" class="status-on">ON</span></p>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

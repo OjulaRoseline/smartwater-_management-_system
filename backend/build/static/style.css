@@ -1,0 +1,56 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    background-color: #005f73;
+    color: white;
+    width: 100%;
+    padding: 1rem 0;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.dashboard-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    width: 100%;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.tank-visual {
+    width: 100px;
+    height: 150px;
+    border: 3px solid #333;
+    border-radius: 0 0 10px 10px;
+    margin: 20px auto;
+    position: relative;
+    background: #eee;
+    overflow: hidden;
+}
+
+#water-fill {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: #0a9396;
+    transition: height 1s ease-in-out;
+}
+
+.status-on { color: #00afb9; font-weight: bold; }
+.status-off { color: #ae2012; font-weight: bold; }
